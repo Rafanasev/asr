@@ -1,0 +1,43 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local outputs
+var/
+*.log
+
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Local config overrides
+*.local.json
+*.local.yaml
+*.local.yml
+*.local.toml
+
+# Secrets and credentials
+*.token
+*.tokens
+*.secret
+*.secrets
+.hf_token
+.hf_token.*
+.netrc
+.npmrc
+.pypirc
+secrets/
+credentials/
+.huggingface/
+.aws/
+.azure/
+.gcp/
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks

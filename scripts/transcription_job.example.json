@@ -1,0 +1,15 @@
+{
+  "input_path": "C:\\Users\\Ravil Afanasyev\\Videos\\example-meeting.mkv",
+  "num_speakers": 4,
+  "context_json": "C:\\Users\\Ravil Afanasyev\\Documents\\ASR\\scripts\\transcription_context.example.json",
+  "output_root": "C:\\Users\\Ravil Afanasyev\\Documents\\ASR\\var\\transcription\\runs",
+  "cleanup_intermediate_audio": true,
+  "model": "C:\\Users\\Ravil Afanasyev\\AppData\\Local\\Temp\\zmt_model_cache_large_v3\\faster-whisper-large-v3",
+  "device": "cuda",
+  "compute_type": "float16",
+  "threads": 0,
+  "vad_mode": "off",
+  "beam_size": 8,
+  "best_of": 8,
+  "initial_prompt": ""
+}

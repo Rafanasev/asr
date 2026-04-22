@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+repo_root="$(git rev-parse --show-toplevel)"
+cd "$repo_root"
+
+if command -v py >/dev/null 2>&1; then
+  py -3 scripts/check_secrets.py --tracked
+elif command -v python3 >/dev/null 2>&1; then
+  python3 scripts/check_secrets.py --tracked
+elif command -v python >/dev/null 2>&1; then
+  python scripts/check_secrets.py --tracked
+else
+  echo "No Python interpreter found for secret scan." >&2
+  exit 1
+fi
